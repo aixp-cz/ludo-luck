@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "seed": 20260412,
+    "workers": 14,
+    "budgetMs": 510000,
+    "nReduced": false,
+    "speedTest": {
+      "N": 60,
+      "games": 28,
+      "seconds": 1,
+      "gamesPerSec": 27.861
+    },
+    "note": "workery dokoncuji rozehranou partii po uplynuti rozpoctu (bez zkresleni zahozenim); seat rollout hrace losovan",
+    "wallClockSeconds": 510.8
+  },
+  "results": {
+    "A": {
+      "config": "A",
+      "N": 60,
+      "opponents": "3x leader",
+      "games": 17691,
+      "wins": 3554,
+      "winPct": 20.09,
+      "ci95HalfWidthPp": 0.59,
+      "baselinePct": 25,
+      "unfinished": 0,
+      "phaseSeconds": 229.4,
+      "gamesPerSec": 77.116,
+      "decisions": 388007,
+      "disagreeLeaderPct": 43.94,
+      "disagreeMachinePct": 42.89
+    },
+    "B": {
+      "config": "B",
+      "N": 60,
+      "opponents": "3x machine",
+      "games": 9527,
+      "wins": 1757,
+      "winPct": 18.44,
+      "ci95HalfWidthPp": 0.78,
+      "baselinePct": 25,
+      "unfinished": 0,
+      "phaseSeconds": 127.6,
+      "gamesPerSec": 74.688
+    },
+    "C": {
+      "config": "C",
+      "N": 15,
+      "opponents": "3x leader",
+      "games": 48740,
+      "wins": 9151,
+      "winPct": 18.78,
+      "ci95HalfWidthPp": 0.35,
+      "baselinePct": 25,
+      "unfinished": 0,
+      "phaseSeconds": 152.8,
+      "gamesPerSec": 319.006
+    }
+  }
+}

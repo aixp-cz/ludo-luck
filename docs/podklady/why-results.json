@@ -1,0 +1,6 @@
+{
+ "zdroj": "node sim/why.js, 20 000 partií na řádek, seed 7 a 11",
+ "last": { "capturedPerGame": 7.86, "leadersCapturedPerGame": 2.95, "capturesPerGame": 3.29, "leadersCapturesPerGame": 4.47 },
+ "onTrack": { "base": 3.60, "mustDeploy": 5.11, "threeTries": 2.78 },
+ "victimOnOwnStart": { "base": 0.77, "mustDeploy": 6.57 }
+}

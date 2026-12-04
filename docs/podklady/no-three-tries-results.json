@@ -1,0 +1,9 @@
+{
+ "zdroj": "node sim/no-three-tries.js, 40 000 partií na řádek, pravidlo threeTries=false, 1 hráč vs 3 stejní soupeři",
+ "deployerVs3Leader": { "winPct": 33.01, "ci": 0.46 },
+ "tunedVs3Leader": { "winPct": 41.11, "ci": 0.48 },
+ "tunedVs3Deployer": { "winPct": 30.29, "ci": 0.45 },
+ "leaderVs3Deployer": { "winPct": 18.97, "ci": 0.38 },
+ "leaderVs3Tuned": { "winPct": 18.39, "ci": 0.38 },
+ "deployerVs3Tuned": { "winPct": 20.93, "ci": 0.40 }
+}

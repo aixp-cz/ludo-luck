@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "seed": 20260413,
+    "workers": 14,
+    "wallClockSeconds": 301.4,
+    "unfinished": {
+      "K": 0,
+      "H": 0,
+      "T": 0
+    },
+    "phaseSeconds": {
+      "K": 0.577,
+      "H": 210.591,
+      "T": 90.163
+    }
+  },
+  "results": {
+    "H": {
+      "N": 200,
+      "games": 7309,
+      "winPct": 27.32,
+      "ci95HalfWidthPp": 1.02,
+      "decisions": 104697,
+      "deviatePct": 0.66,
+      "absDMedianPp": 2.5,
+      "absDP90Pp": 7.5,
+      "note": "absD = |D| nejlepsi alternativy vs machine tah, zatizeno sumem (max pres alternativy)"
+    },
+    "T": {
+      "N": 60,
+      "games": 8863,
+      "winPct": 25.7,
+      "ci95HalfWidthPp": 0.91
+    },
+    "K": {
+      "games": 40012,
+      "winPct": 26.97,
+      "ci95HalfWidthPp": 0.43
+    }
+  }
+}

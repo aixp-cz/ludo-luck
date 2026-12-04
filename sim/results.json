@@ -1,0 +1,977 @@
+{
+ "meta": {
+  "seed": 20241204,
+  "datum": "2026-12-04T11:40:59.720Z",
+  "node": "v24.20.0",
+  "casSekundy": 147.3,
+  "partiiCelkem": 16640000,
+  "dokonceno": [
+   "vsLeaders",
+   "tournament",
+   "capture",
+   "tuning",
+   "seat",
+   "length",
+   "variants",
+   "moments"
+  ],
+  "poznamka": "hotovo"
+ },
+ "vsLeaders": [
+  {
+   "id": "random",
+   "label": "Náhodný",
+   "winPct": 10.25,
+   "ci": 0.24,
+   "games": 60000
+  },
+  {
+   "id": "leader",
+   "label": "Vůdce",
+   "winPct": 25.05,
+   "ci": 0.35,
+   "games": 60000
+  },
+  {
+   "id": "last",
+   "label": "Opatrný",
+   "winPct": 0.73,
+   "ci": 0.07,
+   "games": 60000
+  },
+  {
+   "id": "aggro",
+   "label": "Vyhazovač",
+   "winPct": 25.86,
+   "ci": 0.35,
+   "games": 60000
+  },
+  {
+   "id": "pacifist",
+   "label": "Pacifista",
+   "winPct": 23.45,
+   "ci": 0.34,
+   "games": 60000
+  },
+  {
+   "id": "deployer",
+   "label": "Nasazovač",
+   "winPct": 21.37,
+   "ci": 0.33,
+   "games": 60000
+  },
+  {
+   "id": "coward",
+   "label": "Zbabělec",
+   "winPct": 25.52,
+   "ci": 0.35,
+   "games": 60000
+  },
+  {
+   "id": "avenger",
+   "label": "Mstitel",
+   "winPct": 23.76,
+   "ci": 0.34,
+   "games": 60000
+  },
+  {
+   "id": "homer",
+   "label": "Domácí",
+   "winPct": 25.08,
+   "ci": 0.35,
+   "games": 60000
+  },
+  {
+   "id": "swarm",
+   "label": "Peloton",
+   "winPct": 1.22,
+   "ci": 0.09,
+   "games": 60000
+  },
+  {
+   "id": "machine",
+   "label": "Stroj",
+   "winPct": 24.99,
+   "ci": 0.35,
+   "games": 60000
+  }
+ ],
+ "tournament": [
+  {
+   "id": "random",
+   "label": "Náhodný",
+   "winPct": 14.29,
+   "ci": 0.21,
+   "games": 109264,
+   "participations": 109264
+  },
+  {
+   "id": "leader",
+   "label": "Vůdce",
+   "winPct": 33.43,
+   "ci": 0.28,
+   "games": 108771,
+   "participations": 108771
+  },
+  {
+   "id": "last",
+   "label": "Opatrný",
+   "winPct": 1.15,
+   "ci": 0.06,
+   "games": 109282,
+   "participations": 109282
+  },
+  {
+   "id": "aggro",
+   "label": "Vyhazovač",
+   "winPct": 34.28,
+   "ci": 0.28,
+   "games": 109258,
+   "participations": 109258
+  },
+  {
+   "id": "pacifist",
+   "label": "Pacifista",
+   "winPct": 30.93,
+   "ci": 0.27,
+   "games": 109256,
+   "participations": 109256
+  },
+  {
+   "id": "deployer",
+   "label": "Nasazovač",
+   "winPct": 28.15,
+   "ci": 0.27,
+   "games": 108986,
+   "participations": 108986
+  },
+  {
+   "id": "coward",
+   "label": "Zbabělec",
+   "winPct": 33.43,
+   "ci": 0.28,
+   "games": 109533,
+   "participations": 109533
+  },
+  {
+   "id": "avenger",
+   "label": "Mstitel",
+   "winPct": 31.29,
+   "ci": 0.28,
+   "games": 109061,
+   "participations": 109061
+  },
+  {
+   "id": "homer",
+   "label": "Domácí",
+   "winPct": 33.39,
+   "ci": 0.28,
+   "games": 108532,
+   "participations": 108532
+  },
+  {
+   "id": "swarm",
+   "label": "Peloton",
+   "winPct": 2.01,
+   "ci": 0.08,
+   "games": 109304,
+   "participations": 109304
+  },
+  {
+   "id": "machine",
+   "label": "Stroj",
+   "winPct": 32.79,
+   "ci": 0.28,
+   "games": 108753,
+   "participations": 108753
+  }
+ ],
+ "capture": {
+  "aggroVs3Pacifist": {
+   "base": 25,
+   "winPct": 28.07,
+   "ci": 0.2,
+   "games": 200000
+  },
+  "pacifistVs3Aggro": {
+   "base": 25,
+   "winPct": 22.31,
+   "ci": 0.18,
+   "games": 200000
+  },
+  "aggroTeamVsPacifistTeam": {
+   "base": 50,
+   "winPct": 53.8,
+   "ci": 0.22,
+   "games": 200000
+  },
+  "aggroVs3Leader": {
+   "base": 25,
+   "winPct": 25.87,
+   "ci": 0.19,
+   "games": 200000
+  },
+  "disagree": {
+   "games": 100000,
+   "decisions": 5063088,
+   "aggroDiffersFromLeaderPct": 3.54,
+   "aggroDiffersCi": 0.02,
+   "captureAvailableInDecisionsPct": 8.09,
+   "captureAvailableCi": 0.02,
+   "captureAvailableInAllMovesPct": 5.06,
+   "movesTotal": 23440429,
+   "poznamka": "winPct/ci v teto sekci u disagree jsou podily rozhodnuti; \"games\" je pocet partii 4x leader"
+  }
+ },
+ "tuning": {
+  "puvodniVahy": {
+   "progress": 1,
+   "capture": 3,
+   "captureValue": 2,
+   "deploy": 2,
+   "home": 2,
+   "dangerAfter": -1.5,
+   "dangerBefore": 1,
+   "lead": 1,
+   "leaveStart": 0.5
+  },
+  "doladeneVahy": {
+   "progress": 1.8,
+   "capture": 3,
+   "captureValue": 2.27,
+   "deploy": 1.87,
+   "home": 2.14,
+   "dangerAfter": -2.44,
+   "dangerBefore": -0.15,
+   "lead": 2.58,
+   "leaveStart": -0.54
+  },
+  "generaci": 66,
+  "lambda": 7,
+  "fitnessPartii": 20000,
+  "historie": [
+   {
+    "gen": 1,
+    "parentFit": 25.2,
+    "bestFit": 25.2
+   },
+   {
+    "gen": 2,
+    "parentFit": 25.26,
+    "bestFit": 25.99
+   },
+   {
+    "gen": 3,
+    "parentFit": 26.08,
+    "bestFit": 27.63
+   },
+   {
+    "gen": 4,
+    "parentFit": 27.05,
+    "bestFit": 27.43
+   },
+   {
+    "gen": 5,
+    "parentFit": 27.48,
+    "bestFit": 27.91
+   },
+   {
+    "gen": 6,
+    "parentFit": 27.43,
+    "bestFit": 27.78
+   },
+   {
+    "gen": 7,
+    "parentFit": 27.24,
+    "bestFit": 27.4
+   },
+   {
+    "gen": 8,
+    "parentFit": 27.26,
+    "bestFit": 27.96
+   },
+   {
+    "gen": 9,
+    "parentFit": 27.58,
+    "bestFit": 27.88
+   },
+   {
+    "gen": 10,
+    "parentFit": 28,
+    "bestFit": 28
+   },
+   {
+    "gen": 11,
+    "parentFit": 27.23,
+    "bestFit": 27.39
+   },
+   {
+    "gen": 12,
+    "parentFit": 27.28,
+    "bestFit": 27.49
+   },
+   {
+    "gen": 13,
+    "parentFit": 27.32,
+    "bestFit": 27.72
+   },
+   {
+    "gen": 14,
+    "parentFit": 27.85,
+    "bestFit": 28.01
+   },
+   {
+    "gen": 15,
+    "parentFit": 27.71,
+    "bestFit": 27.71
+   },
+   {
+    "gen": 16,
+    "parentFit": 26.78,
+    "bestFit": 27.77
+   },
+   {
+    "gen": 17,
+    "parentFit": 27.9,
+    "bestFit": 28.22
+   },
+   {
+    "gen": 18,
+    "parentFit": 27.16,
+    "bestFit": 27.57
+   },
+   {
+    "gen": 19,
+    "parentFit": 26.73,
+    "bestFit": 27.27
+   },
+   {
+    "gen": 20,
+    "parentFit": 27.77,
+    "bestFit": 28.26
+   },
+   {
+    "gen": 21,
+    "parentFit": 27.22,
+    "bestFit": 28.01
+   },
+   {
+    "gen": 22,
+    "parentFit": 27.6,
+    "bestFit": 27.69
+   },
+   {
+    "gen": 23,
+    "parentFit": 26.89,
+    "bestFit": 27.5
+   },
+   {
+    "gen": 24,
+    "parentFit": 27.26,
+    "bestFit": 28.16
+   },
+   {
+    "gen": 25,
+    "parentFit": 27.82,
+    "bestFit": 27.82
+   },
+   {
+    "gen": 26,
+    "parentFit": 27.02,
+    "bestFit": 27.74
+   },
+   {
+    "gen": 27,
+    "parentFit": 27.44,
+    "bestFit": 27.57
+   },
+   {
+    "gen": 28,
+    "parentFit": 27.45,
+    "bestFit": 27.69
+   },
+   {
+    "gen": 29,
+    "parentFit": 27.46,
+    "bestFit": 27.62
+   },
+   {
+    "gen": 30,
+    "parentFit": 27.5,
+    "bestFit": 27.64
+   },
+   {
+    "gen": 31,
+    "parentFit": 26.96,
+    "bestFit": 27.96
+   },
+   {
+    "gen": 32,
+    "parentFit": 27.29,
+    "bestFit": 27.46
+   },
+   {
+    "gen": 33,
+    "parentFit": 27.2,
+    "bestFit": 27.2
+   },
+   {
+    "gen": 34,
+    "parentFit": 26.73,
+    "bestFit": 27.51
+   },
+   {
+    "gen": 35,
+    "parentFit": 27.43,
+    "bestFit": 27.43
+   },
+   {
+    "gen": 36,
+    "parentFit": 27.08,
+    "bestFit": 28.37
+   },
+   {
+    "gen": 37,
+    "parentFit": 27.57,
+    "bestFit": 27.83
+   },
+   {
+    "gen": 38,
+    "parentFit": 27.73,
+    "bestFit": 27.73
+   },
+   {
+    "gen": 39,
+    "parentFit": 26.29,
+    "bestFit": 27.79
+   },
+   {
+    "gen": 40,
+    "parentFit": 27.5,
+    "bestFit": 27.59
+   },
+   {
+    "gen": 41,
+    "parentFit": 27.1,
+    "bestFit": 27.69
+   },
+   {
+    "gen": 42,
+    "parentFit": 26.8,
+    "bestFit": 27.74
+   },
+   {
+    "gen": 43,
+    "parentFit": 27,
+    "bestFit": 27.45
+   },
+   {
+    "gen": 44,
+    "parentFit": 27.35,
+    "bestFit": 27.48
+   },
+   {
+    "gen": 45,
+    "parentFit": 26.83,
+    "bestFit": 27.96
+   },
+   {
+    "gen": 46,
+    "parentFit": 27.35,
+    "bestFit": 27.44
+   },
+   {
+    "gen": 47,
+    "parentFit": 27.57,
+    "bestFit": 27.58
+   },
+   {
+    "gen": 48,
+    "parentFit": 27.83,
+    "bestFit": 27.83
+   },
+   {
+    "gen": 49,
+    "parentFit": 27.2,
+    "bestFit": 27.53
+   },
+   {
+    "gen": 50,
+    "parentFit": 26.86,
+    "bestFit": 27.22
+   },
+   {
+    "gen": 51,
+    "parentFit": 27.4,
+    "bestFit": 27.57
+   },
+   {
+    "gen": 52,
+    "parentFit": 27.16,
+    "bestFit": 27.57
+   },
+   {
+    "gen": 53,
+    "parentFit": 27.27,
+    "bestFit": 27.54
+   },
+   {
+    "gen": 54,
+    "parentFit": 27.08,
+    "bestFit": 27.29
+   },
+   {
+    "gen": 55,
+    "parentFit": 26.98,
+    "bestFit": 27.41
+   },
+   {
+    "gen": 56,
+    "parentFit": 27.12,
+    "bestFit": 27.52
+   },
+   {
+    "gen": 57,
+    "parentFit": 27.54,
+    "bestFit": 27.57
+   },
+   {
+    "gen": 58,
+    "parentFit": 27.46,
+    "bestFit": 27.78
+   },
+   {
+    "gen": 59,
+    "parentFit": 27.05,
+    "bestFit": 27.77
+   },
+   {
+    "gen": 60,
+    "parentFit": 26.84,
+    "bestFit": 27.55
+   },
+   {
+    "gen": 61,
+    "parentFit": 27.35,
+    "bestFit": 27.81
+   },
+   {
+    "gen": 62,
+    "parentFit": 26.86,
+    "bestFit": 27.4
+   },
+   {
+    "gen": 63,
+    "parentFit": 27.33,
+    "bestFit": 27.33
+   },
+   {
+    "gen": 64,
+    "parentFit": 28.1,
+    "bestFit": 28.12
+   },
+   {
+    "gen": 65,
+    "parentFit": 27.43,
+    "bestFit": 27.63
+   },
+   {
+    "gen": 66,
+    "parentFit": 27.37,
+    "bestFit": 27.8
+   }
+  ],
+  "overeni": {
+   "vs3Leader": {
+    "winPct": 27.16,
+    "ci": 0.16,
+    "games": 300000
+   },
+   "vs3Aggro": {
+    "winPct": 26.36,
+    "ci": 0.16,
+    "games": 300000
+   },
+   "vs3PuvodniStroj": {
+    "winPct": 26.32,
+    "ci": 0.16,
+    "games": 300000
+   },
+   "vs3Random": {
+    "winPct": 49.03,
+    "ci": 0.18,
+    "games": 300000
+   },
+   "puvodniStrojVs3Leader": {
+    "winPct": 25.03,
+    "ci": 0.16,
+    "games": 300000
+   }
+  },
+  "poznamka": "overeni na 300 000 partiich s jinym seedem; sdileny seed (common random numbers) v ramci generace"
+ },
+ "seat": {
+  "machine": [
+   {
+    "seat": 1,
+    "winPct": 25.7,
+    "ci": 0.14,
+    "games": 400000
+   },
+   {
+    "seat": 2,
+    "winPct": 25.17,
+    "ci": 0.13,
+    "games": 400000
+   },
+   {
+    "seat": 3,
+    "winPct": 24.72,
+    "ci": 0.13,
+    "games": 400000
+   },
+   {
+    "seat": 4,
+    "winPct": 24.42,
+    "ci": 0.13,
+    "games": 400000
+   }
+  ],
+  "machineUnfinished": 0,
+  "leader": [
+   {
+    "seat": 1,
+    "winPct": 25.97,
+    "ci": 0.14,
+    "games": 400000
+   },
+   {
+    "seat": 2,
+    "winPct": 25.13,
+    "ci": 0.13,
+    "games": 400000
+   },
+   {
+    "seat": 3,
+    "winPct": 24.58,
+    "ci": 0.13,
+    "games": 400000
+   },
+   {
+    "seat": 4,
+    "winPct": 24.32,
+    "ci": 0.13,
+    "games": 400000
+   }
+  ],
+  "leaderUnfinished": 0
+ },
+ "length": {
+  "machine": {
+   "games": 50000,
+   "rolls": {
+    "mean": 384.11,
+    "median": 377,
+    "p5": 273,
+    "p95": 520,
+    "min": 179,
+    "max": 851
+   },
+   "turns": {
+    "mean": 237.63,
+    "median": 234,
+    "p5": 170,
+    "p95": 318,
+    "min": 102,
+    "max": 526
+   },
+   "unfinished": 0
+  },
+  "leader": {
+   "games": 50000,
+   "rolls": {
+    "mean": 345.38,
+    "median": 339,
+    "p5": 257,
+    "p95": 455,
+    "min": 169,
+    "max": 689
+   },
+   "turns": {
+    "mean": 211.38,
+    "median": 208,
+    "p5": 159,
+    "p95": 276,
+    "min": 106,
+    "max": 401
+   },
+   "unfinished": 0
+  },
+  "random": {
+   "games": 50000,
+   "rolls": {
+    "mean": 396.76,
+    "median": 388,
+    "p5": 277,
+    "p95": 546,
+    "min": 185,
+    "max": 849
+   },
+   "turns": {
+    "mean": 269.01,
+    "median": 264,
+    "p5": 189,
+    "p95": 366,
+    "min": 112,
+    "max": 564
+   },
+   "unfinished": 0
+  },
+  "last": {
+   "games": 50000,
+   "rolls": {
+    "mean": 682.31,
+    "median": 656,
+    "p5": 376,
+    "p95": 1084,
+    "min": 196,
+    "max": 2445
+   },
+   "turns": {
+    "mean": 497.53,
+    "median": 478,
+    "p5": 272,
+    "p95": 794,
+    "min": 129,
+    "max": 1801
+   },
+   "unfinished": 0
+  }
+ },
+ "variants": [
+  {
+   "id": "base",
+   "label": "Základní pravidla",
+   "rules": {},
+   "games": 60000,
+   "rollsMean": 384.02,
+   "rollsMedian": 376,
+   "machineVs3Leader": {
+    "winPct": 27.24,
+    "ci": 0.36,
+    "games": 60000
+   },
+   "aggroVs3Pacifist": {
+    "winPct": 27.66,
+    "ci": 0.36,
+    "games": 60000
+   },
+   "capturesPerGame": 16.43,
+   "unfinished": 0
+  },
+  {
+   "id": "threeTries",
+   "label": "Bez tří pokusů na nasazení",
+   "rules": {
+    "threeTries": false
+   },
+   "games": 60000,
+   "rollsMean": 311.08,
+   "rollsMedian": 307,
+   "machineVs3Leader": {
+    "winPct": 31.09,
+    "ci": 0.37,
+    "games": 60000
+   },
+   "aggroVs3Pacifist": {
+    "winPct": 27.43,
+    "ci": 0.36,
+    "games": 60000
+   },
+   "capturesPerGame": 10.54,
+   "unfinished": 0
+  },
+  {
+   "id": "sixAgain",
+   "label": "Šestka nehází znovu",
+   "rules": {
+    "sixAgain": false
+   },
+   "games": 60000,
+   "rollsMean": 364.05,
+   "rollsMedian": 357,
+   "machineVs3Leader": {
+    "winPct": 29.16,
+    "ci": 0.36,
+    "games": 60000
+   },
+   "aggroVs3Pacifist": {
+    "winPct": 28.49,
+    "ci": 0.36,
+    "games": 60000
+   },
+   "capturesPerGame": 14.34,
+   "unfinished": 0
+  },
+  {
+   "id": "mustDeploy",
+   "label": "Povinné nasazení na šestku",
+   "rules": {
+    "mustDeploy": true
+   },
+   "games": 60000,
+   "rollsMean": 474.22,
+   "rollsMedian": 464,
+   "machineVs3Leader": {
+    "winPct": 25.35,
+    "ci": 0.35,
+    "games": 60000
+   },
+   "aggroVs3Pacifist": {
+    "winPct": 36.27,
+    "ci": 0.38,
+    "games": 60000
+   },
+   "capturesPerGame": 38.34,
+   "unfinished": 0
+  },
+  {
+   "id": "mustCapture",
+   "label": "Povinné vyhození",
+   "rules": {
+    "mustCapture": true
+   },
+   "games": 60000,
+   "rollsMean": 387,
+   "rollsMedian": 380,
+   "machineVs3Leader": {
+    "winPct": 26.24,
+    "ci": 0.35,
+    "games": 60000
+   },
+   "aggroVs3Pacifist": {
+    "winPct": 24.92,
+    "ci": 0.35,
+    "games": 60000
+   },
+   "capturesPerGame": 16.88,
+   "unfinished": 0
+  },
+  {
+   "id": "mustClearStart",
+   "label": "Povinné uvolnění startu",
+   "rules": {
+    "mustClearStart": true
+   },
+   "games": 60000,
+   "rollsMean": 382.76,
+   "rollsMedian": 375,
+   "machineVs3Leader": {
+    "winPct": 26.93,
+    "ci": 0.35,
+    "games": 60000
+   },
+   "aggroVs3Pacifist": {
+    "winPct": 27.94,
+    "ci": 0.36,
+    "games": 60000
+   },
+   "capturesPerGame": 16.34,
+   "unfinished": 0
+  },
+  {
+   "id": "jumpInHome",
+   "label": "Zákaz přeskakování v domečku",
+   "rules": {
+    "jumpInHome": false
+   },
+   "games": 60000,
+   "rollsMean": 389.08,
+   "rollsMedian": 382,
+   "machineVs3Leader": {
+    "winPct": 26.57,
+    "ci": 0.35,
+    "games": 60000
+   },
+   "aggroVs3Pacifist": {
+    "winPct": 27.96,
+    "ci": 0.36,
+    "games": 60000
+   },
+   "capturesPerGame": 16.71,
+   "unfinished": 0
+  },
+  {
+   "id": "safeStart",
+   "label": "Bezpečný start (nelze vyhodit ze startu)",
+   "rules": {
+    "safeStart": true
+   },
+   "games": 60000,
+   "rollsMean": 384.26,
+   "rollsMedian": 377,
+   "machineVs3Leader": {
+    "winPct": 27.66,
+    "ci": 0.36,
+    "games": 60000
+   },
+   "aggroVs3Pacifist": {
+    "winPct": 27.9,
+    "ci": 0.36,
+    "games": 60000
+   },
+   "capturesPerGame": 16.19,
+   "unfinished": 0
+  },
+  {
+   "id": "allStrict",
+   "label": "Všechno přísné",
+   "rules": {
+    "mustDeploy": true,
+    "mustCapture": true,
+    "mustClearStart": true,
+    "jumpInHome": false
+   },
+   "games": 60000,
+   "rollsMean": 563.02,
+   "rollsMedian": 549,
+   "machineVs3Leader": {
+    "winPct": 24.43,
+    "ci": 0.34,
+    "games": 60000
+   },
+   "aggroVs3Pacifist": {
+    "winPct": 25.05,
+    "ci": 0.35,
+    "games": 60000
+   },
+   "capturesPerGame": 51.63,
+   "unfinished": 0
+  }
+ ],
+ "moments": {
+  "firstDeploy": {
+   "winPct": 27.34,
+   "ci": 0.28,
+   "games": 100000
+  },
+  "firstCaptured": {
+   "winPct": 19.1,
+   "ci": 0.24,
+   "games": 99998
+  },
+  "firstCapturer": {
+   "winPct": 28.94,
+   "ci": 0.28,
+   "games": 99998
+  },
+  "firstHome": {
+   "winPct": 39.21,
+   "ci": 0.3,
+   "games": 100000
+  },
+  "avgCapturesWinner": 4.573,
+  "avgCapturesLoserEach": 3.955,
+  "games": 100000
+ }
+}

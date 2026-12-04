@@ -1,0 +1,63 @@
+{
+ "meta": {
+  "seed": 58116302,
+  "workers": 14,
+  "wallClockSeconds": 228.4
+ },
+ "A": {
+  "rules": {},
+  "generations": 85,
+  "weights": {
+   "progress": 0.7,
+   "capture": 4,
+   "captureValue": 3.61,
+   "deploy": 0.06,
+   "home": 1.59,
+   "dangerAfter": -2.3,
+   "dangerBefore": 0.4,
+   "lead": 2.27,
+   "leaveStart": -1.24
+  },
+  "tuned": {
+   "winPct": 25.23,
+   "ci": 0.22,
+   "games": 150000,
+   "unfinished": 0
+  },
+  "control": {
+   "winPct": 24.98,
+   "ci": 0.22,
+   "games": 150000,
+   "unfinished": 0
+  }
+ },
+ "B": {
+  "rules": {
+   "threeTries": false
+  },
+  "generations": 59,
+  "weights": {
+   "progress": -1.11,
+   "capture": 3.05,
+   "captureValue": 3.26,
+   "deploy": 2.41,
+   "home": 1.39,
+   "dangerAfter": -1.82,
+   "dangerBefore": 0.55,
+   "lead": 2.13,
+   "leaveStart": -0.19
+  },
+  "tuned": {
+   "winPct": 26.49,
+   "ci": 0.22,
+   "games": 150000,
+   "unfinished": 0
+  },
+  "control": {
+   "winPct": 25.06,
+   "ci": 0.22,
+   "games": 150000,
+   "unfinished": 0
+  }
+ }
+}

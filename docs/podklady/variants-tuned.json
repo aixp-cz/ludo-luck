@@ -1,0 +1,438 @@
+{
+ "meta": {
+  "seed": 77031204,
+  "workers": 14,
+  "wallClockSeconds": 398.5,
+  "tuneBudgetPerVariantSeconds": [
+   34.7,
+   40,
+   40,
+   40,
+   40,
+   40,
+   40,
+   40,
+   40
+  ],
+  "lambda": 7,
+  "fitnessGames": 16000,
+  "verifyGames": 120000
+ },
+ "variants": [
+  {
+   "id": "base",
+   "label": "Základní pravidla",
+   "rules": {},
+   "weights": {
+    "progress": 0.02,
+    "capture": 4.26,
+    "captureValue": 1.12,
+    "deploy": 1.17,
+    "home": 2.8,
+    "dangerAfter": -2.25,
+    "dangerBefore": -0.05,
+    "lead": 1.78,
+    "leaveStart": -0.64
+   },
+   "generations": 37,
+   "tuneSeconds": 34.9,
+   "tuned": {
+    "winPct": 27.34,
+    "ci": 0.25,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "defaultMachine": {
+    "winPct": 27.4,
+    "ci": 0.25,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "aggro": {
+    "winPct": 25.59,
+    "ci": 0.25,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "random": {
+    "winPct": 10.15,
+    "ci": 0.17,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "edge": 2.34,
+   "luckFloor": 10.15
+  },
+  {
+   "id": "threeTries",
+   "label": "Bez tří pokusů na nasazení",
+   "rules": {
+    "threeTries": false
+   },
+   "weights": {
+    "progress": -0.18,
+    "capture": 3.88,
+    "captureValue": 3.3,
+    "deploy": 3.25,
+    "home": 0.13,
+    "dangerAfter": -1.32,
+    "dangerBefore": -0.07,
+    "lead": 0.92,
+    "leaveStart": 0.13
+   },
+   "generations": 44,
+   "tuneSeconds": 40.7,
+   "tuned": {
+    "winPct": 41.16,
+    "ci": 0.28,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "defaultMachine": {
+    "winPct": 30.99,
+    "ci": 0.26,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "aggro": {
+    "winPct": 26.68,
+    "ci": 0.25,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "random": {
+    "winPct": 19.1,
+    "ci": 0.22,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "edge": 16.16,
+   "luckFloor": 19.1
+  },
+  {
+   "id": "sixAgain",
+   "label": "Šestka nehází znovu",
+   "rules": {
+    "sixAgain": false
+   },
+   "weights": {
+    "progress": 1.38,
+    "capture": 2.66,
+    "captureValue": 3.25,
+    "deploy": 2.73,
+    "home": 1.69,
+    "dangerAfter": -2.26,
+    "dangerBefore": 0.13,
+    "lead": 2.42,
+    "leaveStart": -0.46
+   },
+   "generations": 39,
+   "tuneSeconds": 40.7,
+   "tuned": {
+    "winPct": 29.95,
+    "ci": 0.26,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "defaultMachine": {
+    "winPct": 29.44,
+    "ci": 0.26,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "aggro": {
+    "winPct": 26.31,
+    "ci": 0.25,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "random": {
+    "winPct": 10.88,
+    "ci": 0.18,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "edge": 4.95,
+   "luckFloor": 10.88
+  },
+  {
+   "id": "mustDeploy",
+   "label": "Povinné nasazení na šestku",
+   "rules": {
+    "mustDeploy": true
+   },
+   "weights": {
+    "progress": 2.36,
+    "capture": 3.57,
+    "captureValue": 3.56,
+    "deploy": 2.17,
+    "home": 1.96,
+    "dangerAfter": -1.91,
+    "dangerBefore": 0.29,
+    "lead": 2.69,
+    "leaveStart": -1.4
+   },
+   "generations": 29,
+   "tuneSeconds": 40.3,
+   "tuned": {
+    "winPct": 27.49,
+    "ci": 0.25,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "defaultMachine": {
+    "winPct": 25.51,
+    "ci": 0.25,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "aggro": {
+    "winPct": 27.22,
+    "ci": 0.25,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "random": {
+    "winPct": 5.96,
+    "ci": 0.13,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "edge": 2.49,
+   "luckFloor": 5.96
+  },
+  {
+   "id": "mustCapture",
+   "label": "Povinné vyhození",
+   "rules": {
+    "mustCapture": true
+   },
+   "weights": {
+    "progress": 1.55,
+    "capture": 2.71,
+    "captureValue": 2.95,
+    "deploy": 1.91,
+    "home": 1.84,
+    "dangerAfter": -3.11,
+    "dangerBefore": 0.66,
+    "lead": 2.62,
+    "leaveStart": -0.77
+   },
+   "generations": 38,
+   "tuneSeconds": 40.2,
+   "tuned": {
+    "winPct": 26.4,
+    "ci": 0.25,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "defaultMachine": {
+    "winPct": 26.43,
+    "ci": 0.25,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "aggro": {
+    "winPct": 24.96,
+    "ci": 0.24,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "random": {
+    "winPct": 11.41,
+    "ci": 0.18,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "edge": 1.4,
+   "luckFloor": 11.41
+  },
+  {
+   "id": "mustClearStart",
+   "label": "Povinné uvolnění startu",
+   "rules": {
+    "mustClearStart": true
+   },
+   "weights": {
+    "progress": 2.23,
+    "capture": 3.5,
+    "captureValue": 3.99,
+    "deploy": 0.4,
+    "home": 1.77,
+    "dangerAfter": -3.9,
+    "dangerBefore": 0.5,
+    "lead": 2.38,
+    "leaveStart": -1.55
+   },
+   "generations": 42,
+   "tuneSeconds": 40.6,
+   "tuned": {
+    "winPct": 26.6,
+    "ci": 0.25,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "defaultMachine": {
+    "winPct": 26.65,
+    "ci": 0.25,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "aggro": {
+    "winPct": 25.71,
+    "ci": 0.25,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "random": {
+    "winPct": 8.89,
+    "ci": 0.16,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "edge": 1.6,
+   "luckFloor": 8.89
+  },
+  {
+   "id": "jumpInHome",
+   "label": "Zákaz přeskakování v domečku",
+   "rules": {
+    "jumpInHome": false
+   },
+   "weights": {
+    "progress": 1.98,
+    "capture": 2.7,
+    "captureValue": 2.29,
+    "deploy": 1.66,
+    "home": 1.93,
+    "dangerAfter": -2.68,
+    "dangerBefore": -0.11,
+    "lead": 3.03,
+    "leaveStart": -0.59
+   },
+   "generations": 41,
+   "tuneSeconds": 40.3,
+   "tuned": {
+    "winPct": 26.36,
+    "ci": 0.25,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "defaultMachine": {
+    "winPct": 26.76,
+    "ci": 0.25,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "aggro": {
+    "winPct": 25.57,
+    "ci": 0.25,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "random": {
+    "winPct": 7.57,
+    "ci": 0.15,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "edge": 1.36,
+   "luckFloor": 7.57
+  },
+  {
+   "id": "safeStart",
+   "label": "Bezpečný start (nelze vyhodit ze startu)",
+   "rules": {
+    "safeStart": true
+   },
+   "weights": {
+    "progress": 0.6,
+    "capture": 1.72,
+    "captureValue": 2.83,
+    "deploy": 2.25,
+    "home": 1.71,
+    "dangerAfter": -3.17,
+    "dangerBefore": 0.3,
+    "lead": 2.58,
+    "leaveStart": -0.34
+   },
+   "generations": 39,
+   "tuneSeconds": 40.6,
+   "tuned": {
+    "winPct": 28.75,
+    "ci": 0.26,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "defaultMachine": {
+    "winPct": 27.8,
+    "ci": 0.25,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "aggro": {
+    "winPct": 26.15,
+    "ci": 0.25,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "random": {
+    "winPct": 10.03,
+    "ci": 0.17,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "edge": 3.75,
+   "luckFloor": 10.03
+  },
+  {
+   "id": "allStrict",
+   "label": "Všechno přísné",
+   "rules": {
+    "mustDeploy": true,
+    "mustCapture": true,
+    "mustClearStart": true,
+    "jumpInHome": false
+   },
+   "weights": {
+    "progress": 1.83,
+    "capture": 3.52,
+    "captureValue": 2.35,
+    "deploy": 0.66,
+    "home": 1.85,
+    "dangerAfter": -1.25,
+    "dangerBefore": 0.38,
+    "lead": 3.24,
+    "leaveStart": -0.67
+   },
+   "generations": 19,
+   "tuneSeconds": 40.4,
+   "tuned": {
+    "winPct": 26.23,
+    "ci": 0.25,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "defaultMachine": {
+    "winPct": 24.2,
+    "ci": 0.24,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "aggro": {
+    "winPct": 25.09,
+    "ci": 0.25,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "random": {
+    "winPct": 7.56,
+    "ci": 0.15,
+    "games": 120000,
+    "unfinished": 0
+   },
+   "edge": 1.23,
+   "luckFloor": 7.56
+  }
+ ]
+}
